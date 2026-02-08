@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alex Chen - Creative Developer Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-950 text-white overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-lg bg-gray-950/80 border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-gradient">AC</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link hover:text-purple-400">Home</a>
+                    <a href="#about" class="nav-link hover:text-purple-400">About</a>
+                    <a href="#skills" class="nav-link hover:text-purple-400">Skills</a>
+                    <a href="#projects" class="nav-link hover:text-purple-400">Projects</a>
+                    <a href="#experience" class="nav-link hover:text-purple-400">Experience</a>
+                    <a href="#contact" class="nav-link hover:text-purple-400">Contact</a>
+                </div>
+                <button id="menuToggle" class="md:hidden">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="fixed inset-0 bg-gray-950 z-40 hidden">
+        <div class="flex flex-col items-center justify-center h-full space-y-8 text-2xl">
+            <a href="#home" class="hover:text-purple-400 mobile-link">Home</a>
+            <a href="#about" class="hover:text-purple-400 mobile-link">About</a>
+            <a href="#skills" class="hover:text-purple-400 mobile-link">Skills</a>
+            <a href="#projects" class="hover:text-purple-400 mobile-link">Projects</a>
+            <a href="#experience" class="hover:text-purple-400 mobile-link">Experience</a>
+            <a href="#contact" class="hover:text-purple-400 mobile-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative grid-pattern">
+        <div class="spotlight" id="spotlight"></div>
+        
+        <!-- Animated Blobs -->
+        <div class="blob w-96 h-96 bg-purple-600 top-10 left-10"></div>
+        <div class="blob w-96 h-96 bg-blue-600 bottom-10 right-10" style="animation-delay: 2s;"></div>
+        <div class="blob w-96 h-96 bg-pink-600 top-1/2 left-1/2" style="animation-delay: 4s;"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                    <span class="inline-block animate-pulse">Hi, I'm</span>
+                    <span class="text-gradient block mt-2">Alex Chen</span>
+                </h1>
+                <div class="text-2xl md:text-3xl mb-8 h-10">
+                    <span id="typedText" class="text-purple-400"></span>
+                    <span class="animate-pulse">|</span>
+                </div>
+                <p class="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
+                    Crafting digital experiences with passion and precision. 
+                    Specializing in modern web technologies and creative solutions.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <button class="glow-button px-8 py-3 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full font-semibold hover:scale-105 transition-transform">
+                        View My Work
+                    </button>
+                    <button class="px-8 py-3 border border-purple-600 rounded-full font-semibold hover:bg-purple-600/20 transition-all">
+                        Download CV
+                    </button>
+                </div>
+                <div class="mt-12 flex justify-center space-x-6">
+                    <a href="#" class="text-2xl hover:text-purple-400 transition-colors"><i class="fab fa-github"></i></a>
+                    <a href="#" class="text-2xl hover:text-purple-400 transition-colors"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-2xl hover:text-purple-400 transition-colors"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-2xl hover:text-purple-400 transition-colors"><i class="fab fa-dribbble"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-2xl text-purple-400"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 relative">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+                About <span class="text-gradient">Me</span>
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="absolute inset-0 gradient-bg rounded-2xl opacity-20 blur-3xl"></div>
+                    <img src="https://picsum.photos/seed/profile/600/600" alt="Profile" class="relative rounded-2xl shadow-2xl">
+                </div>
+                
+                <div class="space-y-6">
+                    <p class="text-gray-300 text-lg leading-relaxed">
+                        I'm a passionate full-stack developer with over 5 years of experience in creating 
+                        innovative digital solutions. My journey in tech started with a curiosity about how 
+                        things work on the web, and it has evolved into a career dedicated to pushing the 
+                        boundaries of what's possible.
+                    </p>
+                    <p class="text-gray-300 text-lg leading-relaxed">
+                        I specialize in React, Node.js, and modern web technologies, with a keen eye for 
+                        design and user experience. When I'm not coding, you can find me exploring new 
+                        technologies, contributing to open-source projects, or sharing my knowledge through 
+                        technical writing.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4 pt-6">
+                        <div class="skill-card p-4 rounded-lg">
+                            <div class="text-3xl font-bold text-purple-400">50+</div>
+                            <div class="text-gray-400">Projects Completed</div>
+                        </div>
+                        <div class="skill-card p-4 rounded-lg">
+                            <div class="text-3xl font-bold text-purple-400">5+</div>
+                            <div class="text-gray-400">Years Experience</div>
+                        </div>
+                        <div class="skill-card p-4 rounded-lg">
+                            <div class="text-3xl font-bold text-purple-400">30+</div>
+                            <div class="text-gray-400">Happy Clients</div>
+                        </div>
+                        <div class="skill-card p-4 rounded-lg">
+                            <div class="text-3xl font-bold text-purple-400">15+</div>
+                            <div class="text-gray-400">Awards Won</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+                Technical <span class="text-gradient">Skills</span>
+            </h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="card-hover skill-card p-6 rounded-xl text-center group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fab fa-react text-cyan-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">React</h3>
+                    <div class="w-full bg-gray-700 rounded-full h-2">
+                        <div class="bg-gradient-to-r from-cyan-400 to-blue-500 h-2 rounded-full" style="width: 90%"></div>
+                    </div>
+                </div>
+                
+                <div class="card-hover skill-card p-6 rounded-xl text-center group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fab fa-node-js text-green-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Node.js</h3>
+                    <div class="w-full bg-gray-700 rounded-full h-2">
+                        <div class="bg-gradient-to-r from-green-400 to-emerald-500 h-2 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+                
+                <div class="card-hover skill-card p-6 rounded-xl text-center group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fab fa-python text-yellow-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Python</h3>
+                    <div class="w-full bg-gray-700 rounded-full h-2">
+                        <div class="bg-gradient-to-r from-yellow-400 to-orange-500 h-2 rounded-full" style="width: 80%"></div>
+                    </div>
+                </div>
+                
+                <div class="card-hover skill-card p-6 rounded-xl text-center group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-database text-purple-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Database</h3>
+                    <div class="w-full bg-gray-700 rounded-full h-2">
+                        <div class="bg-gradient-to-r from-purple-400 to-pink-500 h-2 rounded-full" style="width: 75%"></div>
+                    </div>
+                </div>
+                
+                <div class="card-hover skill-card p-6 rounded-xl text-center group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fab fa-aws text-orange-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">AWS</h3>
+                    <div class="w-full bg-gray-700 rounded-full h-2">
+                        <div class="bg-gradient-to-r from-orange-400 to-red-500 h-2 rounded-full" style="width: 70%"></div>
+                    </div>
+                </div>
+                
+                <div class="card-hover skill-card p-6 rounded-xl text-center group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fab fa-docker text-blue-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Docker</h3>
+                    <div class="w-full bg-gray-700 rounded-full h-2">
+                        <div class="bg-gradient-to-r from-blue-400 to-cyan-500 h-2 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+                
+                <div class="card-hover skill-card p-6 rounded-xl text-center group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fab fa-git-alt text-red-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Git</h3>
+                    <div class="w-full bg-gray-700 rounded-full h-2">
+                        <div class="bg-gradient-to-r from-red-400 to-pink-500 h-2 rounded-full" style="width: 95%"></div>
+                    </div>
+                </div>
+                
+                <div class="card-hover skill-card p-6 rounded-xl text-center group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fab fa-figma text-pink-400"></i>
+                    </div>
+                    <h3 class="font-semibold mb-2">Figma</h3>
+                    <div class="w-full bg-gray-700 rounded-full h-2">
+                        <div class="bg-gradient-to-r from-pink-400 to-purple-500 h-2 rounded-full" style="width: 80%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+                Featured <span class="text-gradient">Projects</span>
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-hover group relative overflow-hidden rounded-2xl bg-gray-900 border border-gray-800">
+                    <div class="absolute inset-0 gradient-bg opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    <img src="https://picsum.photos/seed/project1/400/250" alt="Project 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">E-Commerce Platform</h3>
+                        <p class="text-gray-400 mb-4">Full-stack e-commerce solution with React and Node.js</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">React</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">Node.js</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">MongoDB</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-hover group relative overflow-hidden rounded-2xl bg-gray-900 border border-gray-800">
+                    <div class="absolute inset-0 gradient-bg opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    <img src="https://picsum.photos/seed/project2/400/250" alt="Project 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">AI Chat Application</h3>
+                        <p class="text-gray-400 mb-4">Real-time chat app with AI-powered features</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">Next.js</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">Socket.io</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">OpenAI</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-hover group relative overflow-hidden rounded-2xl bg-gray-900 border border-gray-800">
+                    <div class="absolute inset-0 gradient-bg opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    <img src="https://picsum.photos/seed/project3/400/250" alt="Project 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Task Management System</h3>
+                        <p class="text-gray-400 mb-4">Collaborative project management tool</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">Vue.js</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">Express</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">PostgreSQL</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-hover group relative overflow-hidden rounded-2xl bg-gray-900 border border-gray-800">
+                    <div class="absolute inset-0 gradient-bg opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    <img src="https://picsum.photos/seed/project4/400/250" alt="Project 4" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Social Media Dashboard</h3>
+                        <p class="text-gray-400 mb-4">Analytics dashboard for social media management</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">React</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">D3.js</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">Firebase</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-hover group relative overflow-hidden rounded-2xl bg-gray-900 border border-gray-800">
+                    <div class="absolute inset-0 gradient-bg opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    <img src="https://picsum.photos/seed/project5/400/250" alt="Project 5" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Video Streaming Platform</h3>
+                        <p class="text-gray-400 mb-4">Netflix-like streaming service with WebRTC</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">Next.js</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">WebRTC</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">AWS</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-hover group relative overflow-hidden rounded-2xl bg-gray-900 border border-gray-800">
+                    <div class="absolute inset-0 gradient-bg opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    <img src="https://picsum.photos/seed/project6/400/250" alt="Project 6" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Blockchain Wallet</h3>
+                        <p class="text-gray-400 mb-4">Secure cryptocurrency wallet with DeFi features</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">Web3.js</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">Solidity</span>
+                            <span class="px-3 py-1 bg-purple-600/20 text-purple-400 rounded-full text-sm">Ethereum</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="#" class="text-purple-400 hover:text-purple-300 transition-colors">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+                Work <span class="text-gradient">Experience</span>
+            </h2>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="relative">
+                    <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-gradient-to-b from-purple-600 to-pink-600"></div>
+                    
+                    <div class="space-y-12">
+                        <div class="flex items-center justify-center">
+                            <div class="w-full md:w-5/12 text-right pr-8 hidden md:block">
+                                <h3 class="text-xl font-bold">Senior Full Stack Developer</h3>
+                                <p class="text-purple-400">TechCorp Inc.</p>
+                                <p class="text-gray-400">2022 - Present</p>
+                                <p class="text-gray-300 mt-2">Leading development of enterprise applications and mentoring junior developers.</p>
+                            </div>
+                            <div class="timeline-dot w-4 h-4 bg-purple-600 rounded-full"></div>
+                            <div class="w-full md:w-5/12 pl-8 md:hidden">
+                                <h3 class="text-xl font-bold">Senior Full Stack Developer</h3>
+                                <p class="text-purple-400">TechCorp Inc.</p>
+                                <p class="text-gray-400">2022 - Present</p>
+                                <p class="text-gray-300 mt-2">Leading development of enterprise applications and mentoring junior developers.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-center">
+                            <div class="w-full md:w-5/12 pr-8 md:hidden">
+                                <h3 class="text-xl font-bold">Full Stack Developer</h3>
+                                <p class="text-purple-400">Digital Solutions Ltd.</p>
+                                <p class="text-gray-400">2020 - 2022</p>
+                                <p class="text-gray-300 mt-2">Developed and maintained multiple client projects using modern web technologies.</p>
+                            </div>
+                            <div class="timeline-dot w-4 h-4 bg-purple-600 rounded-full"></div>
+                            <div class="w-full md:w-5/12 pl-8 hidden md:block">
+                                <h3 class="text-xl font-bold">Full Stack Developer</h3>
+                                <p class="text-purple-400">Digital Solutions Ltd.</p>
+                                <p class="text-gray-400">2020 - 2022</p>
+                                <p class="text-gray-300 mt-2">Developed and maintained multiple client projects using modern web technologies.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-center">
+                            <div class="w-full md:w-5/12 text-right pr-8 hidden md:block">
+                                <h3 class="text-xl font-bold">Frontend Developer</h3>
+                                <p class="text-purple-400">Creative Agency</p>
+                                <p class="text-gray-400">2018 - 2020</p>
+                                <p class="text-gray-300 mt-2">Created responsive and interactive user interfaces for various web applications.</p>
+                            </div>
+                            <div class="timeline-dot w-4 h-4 bg-purple-600 rounded-full"></div>
+                            <div class="w-full md:w-5/12 pl-8 md:hidden">
+                                <h3 class="text-xl font-bold">Frontend Developer</h3>
+                                <p class="text-purple-400">Creative Agency</p>
+                                <p class="text-gray-400">2018 - 2020</p>
+                                <p class="text-gray-300 mt-2">Created responsive and interactive user interfaces for various web applications.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+                Client <span class="text-gradient">Testimonials</span>
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="skill-card p-6 rounded-xl">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-300 mb-4">"Alex is an exceptional developer who delivered our project on time and exceeded our expectations. Highly recommended!"</p>
+                    <div class="flex items-center">
+                        <img src="https://picsum.photos/seed/client1/50/50" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-semibold">Sarah Johnson</div>
+                            <div class="text-gray-400 text-sm">CEO, TechStart</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-card p-6 rounded-xl">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-300 mb-4">"Working with Alex was a pleasure. The attention to detail and creative solutions made our project stand out."</p>
+                    <div class="flex items-center">
+                        <img src="https://picsum.photos/seed/client2/50/50" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-semibold">Michael Chen</div>
+                            <div class="text-gray-400 text-sm">Product Manager, InnovateCo</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-card p-6 rounded-xl">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-300 mb-4">"Alex's technical expertise and communication skills made the development process smooth and efficient."</p>
+                    <div class="flex items-center">
+                        <img src="https://picsum.photos/seed/client3/50/50" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-semibold">Emily Davis</div>
+                            <div class="text-gray-400 text-sm">CTO, WebSolutions</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">
+                Get In <span class="text-gradient">Touch</span>
+            </h2>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6">Let's Connect</h3>
+                        <p class="text-gray-300 mb-8">
+                            I'm always interested in hearing about new projects and opportunities. 
+                            Whether you have a question or just want to say hi, feel free to reach out!
+                        </p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i class="fas fa-envelope text-purple-400 w-6"></i>
+                                <span class="ml-4">alex.chen@example.com</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-phone text-purple-400 w-6"></i>
+                                <span class="ml-4">+1 (555) 123-4567</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-map-marker-alt text-purple-400 w-6"></i>
+                                <span class="ml-4">San Francisco, CA</span>
+                            </div>
+                        </div>
+                        
+                        <div class="flex space-x-4 mt-8">
+                            <a href="#" class="w-10 h-10 bg-purple-600/20 rounded-full flex items-center justify-center hover:bg-purple-600 transition-colors">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-purple-600/20 rounded-full flex items-center justify-center hover:bg-purple-600 transition-colors">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-purple-600/20 rounded-full flex items-center justify-center hover:bg-purple-600 transition-colors">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-purple-600/20 rounded-full flex items-center justify-center hover:bg-purple-600 transition-colors">
+                                <i class="fab fa-dribbble"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <form id="contactForm" class="space-y-4">
+                            <input type="text" placeholder="Your Name" class="w-full px-4 py-3 bg-gray-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 transition-all">
+                            <input type="email" placeholder="Your Email" class="w-full px-4 py-3 bg-gray-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 transition-all">
+                            <input type="text" placeholder="Subject" class="w-full px-4 py-3 bg-gray-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 transition-all">
+                            <textarea placeholder="Your Message" rows="5" class="w-full px-4 py-3 bg-gray-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 transition-all resize-none"></textarea>
+                            <button type="submit" class="w-full glow-button px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 rounded-lg font-semibold hover:scale-105 transition-transform">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-gray-400 mb-4 md:mb-0">
+                    © 2024 Alex Chen. All rights reserved.
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-purple-400 transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-purple-400 transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="fixed bottom-8 right-8 w-12 h-12 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full flex items-center justify-center opacity-0 pointer-events-none transition-opacity hover:scale-110">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
